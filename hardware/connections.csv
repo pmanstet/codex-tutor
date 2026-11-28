@@ -1,0 +1,21 @@
+Net,Pico 2 pin,Other connections
+VSYS,39,Charger LOAD+ through 1N5817 anode at charger
+GND,38,Charger LOAD-; BME280 GND; radio GND; display GND; button terminal 2
+3V3,36,BME280 VIN; RFM95W VCC; display VCC; 100uF and 100nF to GND at radio
+SDA,6 GP4,BME280 SDA
+SCL,7 GP5,BME280 SCL
+SCK,14 GP10,RFM95W SCK; display CLK
+MOSI,15 GP11,RFM95W MOSI; display DIN
+MISO,16 GP12,RFM95W MISO
+RF_CS,17 GP13,RFM95W NSS; 10k pull-up to 3V3
+RF_RESET,19 GP14,RFM95W RESET
+RF_IRQ,20 GP15,RFM95W DIO0
+EPD_CS,21 GP16,Display CS; 10k pull-up to 3V3
+EPD_DC,22 GP17,Display DC
+EPD_RESET,24 GP18,Display RST
+EPD_BUSY,25 GP19,Display BUSY
+BUTTON,26 GP20,Sealed momentary switch terminal 1; 100k pull-up to 3V3
+ANT,,RFM95W ANT to 868 MHz antenna via short 50 ohm pigtail
+PV,,6 V panel to charger DC input observing polarity
+BAT,,Protected 1S 4.2 V pack with temperature qualification to charger BAT
+DEBUG,Separate three-pad header,SWCLK; GND; SWDIO

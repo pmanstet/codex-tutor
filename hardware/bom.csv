@@ -1,0 +1,18 @@
+Ref,Qty,Part,Role,Supplier lookup
+U1,1,Raspberry Pi Pico 2,MCU with SWD,TME or Farnell Austria
+U2,1,HopeRF RFM95W-868S2 with breakout,LoRa radio,Mouser Austria
+U3,1,Adafruit 2652 BME280 breakout,Temperature humidity pressure,Mouser Austria
+U4,1,Adafruit 4755 BQ24074,Solar charger with load sharing,Mouser Austria
+DS1,1,Waveshare 12915 V4,Black and white e-paper,Reichelt
+D1,1,1N5817 DO-41,USB supply isolation,Mouser Austria
+R1 R2,2,10k 1%,SPI chip select pull-ups,TME
+R3,1,100k 1%,Switch pull-up,TME
+C1,1,100uF 6.3V or higher,Radio bulk bypass,TME
+C2,1,100nF 16V or higher,Radio high frequency bypass,TME
+PCB1,1,90x65mm isolated pad perfboard,Carrier,Reichelt
+J1 J2,2,1x20 2.54mm socket strips,MCU sockets,TME
+J3,1,3-pin Pico SWD lead,Debug,Reichelt
+SW1,1,12mm IP67 momentary normally open,Display trigger,TME
+AE1,1,868MHz 50-ohm antenna and short pigtail,Radio,RS Austria
+PV1,1,Adafruit 5366 Voltaic P126 136x112x2.7mm,PV input,Kiwi Electronics or Mouser Austria
+BT1,1,Protected 1S 4.2V pack 2200mAh nominal,Battery,Mouser Austria

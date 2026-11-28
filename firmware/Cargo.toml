@@ -1,0 +1,13 @@
+[package]
+name = "weather-station"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+heapless = "0.8"
+embassy-time = "0.4"
+embassy-rp = { version = "0.4", features = ["rp235xa", "critical-section-impl", "time-driver"] }
+embassy-executor = { version = "0.7", features = ["arch-cortex-m", "executor-thread"] }
+cortex-m-rt = "0.7"
+panic-halt = "1"
+font8x8 = { version = "0.3", default-features = false, features = ["unicode"] }
